@@ -1,0 +1,11 @@
+0 Bengal Kedisi
+1 Sfenks
+2 Norveç Orman Kedisi
+3 Scottish Fold
+4 Pers Kedisi
+5 Maine Coon
+6 Siyam Kedisi
+7 British Shorthair
+8 Tekir Kedi
+9 Van Kedisi
+10 Abyssinian Kedisi
